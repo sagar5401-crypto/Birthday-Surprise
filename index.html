@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>✨ A Birthday Surprise For You ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  LOADING SCREEN                           -->
+<!-- ══════════════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-content">
+    <div class="loader-bee">
+      <svg class="bee-svg loader-bee-svg" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+        <!-- Wings -->
+        <ellipse class="wing-l" cx="30" cy="22" rx="28" ry="14" fill="rgba(255,215,0,0.35)" stroke="rgba(255,215,0,0.7)" stroke-width="1"/>
+        <ellipse class="wing-r" cx="90" cy="22" rx="28" ry="14" fill="rgba(255,215,0,0.35)" stroke="rgba(255,215,0,0.7)" stroke-width="1"/>
+        <!-- Body -->
+        <ellipse cx="60" cy="45" rx="22" ry="30" fill="#1a1a1a" stroke="#f5c518" stroke-width="1.5"/>
+        <ellipse cx="60" cy="33" rx="14" ry="10" fill="#f5c518"/>
+        <!-- Stripes -->
+        <rect x="39" y="44" width="42" height="7" rx="3" fill="#f5c518" opacity="0.9"/>
+        <rect x="40" y="57" width="40" height="6" rx="3" fill="#f5c518" opacity="0.7"/>
+        <!-- Eyes -->
+        <circle cx="55" cy="30" r="3" fill="#111"/>
+        <circle cx="65" cy="30" r="3" fill="#111"/>
+        <circle cx="56" cy="29" r="1" fill="#fff"/>
+        <circle cx="66" cy="29" r="1" fill="#fff"/>
+        <!-- Antennae -->
+        <line x1="53" y1="23" x2="44" y2="10" stroke="#f5c518" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="67" y1="23" x2="76" y2="10" stroke="#f5c518" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="44" cy="9" r="2.5" fill="#f5c518"/>
+        <circle cx="76" cy="9" r="2.5" fill="#f5c518"/>
+      </svg>
+    </div>
+    <p class="loader-text">Preparing something special...</p>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  MUSIC TOGGLE                             -->
+<!-- ══════════════════════════════════════════ -->
+<button id="music-btn" aria-label="Toggle music">
+  <span class="music-icon">♪</span>
+  <span class="music-label">Music</span>
+</button>
+
+<!-- BEE CURSOR -->
+<div id="bee-cursor">
+  <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+    <ellipse class="wing-l" cx="14" cy="10" rx="13" ry="7" fill="rgba(255,215,0,0.4)" stroke="rgba(255,215,0,0.8)" stroke-width="0.8"/>
+    <ellipse class="wing-r" cx="46" cy="10" rx="13" ry="7" fill="rgba(255,215,0,0.4)" stroke="rgba(255,215,0,0.8)" stroke-width="0.8"/>
+    <ellipse cx="30" cy="24" rx="12" ry="14" fill="#1a1a1a" stroke="#f5c518" stroke-width="1"/>
+    <ellipse cx="30" cy="17" rx="8" ry="6" fill="#f5c518"/>
+    <rect x="19" y="23" width="22" height="4" rx="2" fill="#f5c518" opacity="0.9"/>
+    <rect x="20" y="30" width="20" height="3" rx="1.5" fill="#f5c518" opacity="0.7"/>
+    <circle cx="27" cy="15" r="1.8" fill="#111"/>
+    <circle cx="33" cy="15" r="1.8" fill="#111"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 1 · WELCOME                      -->
+<!-- ══════════════════════════════════════════ -->
+<section id="welcome" class="section">
+  <div class="star-field" id="star-field"></div>
+  <div class="floating-particles" id="particles-welcome"></div>
+
+  <div class="welcome-content">
+    <div class="hero-bee-container">
+      <div class="bee-glow-ring"></div>
+      <svg class="bee-svg hero-bee" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg">
+        <ellipse class="wing-l" cx="52" cy="38" rx="48" ry="24" fill="rgba(255,215,0,0.25)" stroke="rgba(255,215,0,0.6)" stroke-width="1.5"/>
+        <ellipse class="wing-r" cx="148" cy="38" rx="48" ry="24" fill="rgba(255,215,0,0.25)" stroke="rgba(255,215,0,0.6)" stroke-width="1.5"/>
+        <ellipse cx="100" cy="85" rx="36" ry="50" fill="#111" stroke="#f5c518" stroke-width="2"/>
+        <ellipse cx="100" cy="58" rx="24" ry="18" fill="#f5c518"/>
+        <rect x="66" y="80" width="68" height="12" rx="6" fill="#f5c518" opacity="0.9"/>
+        <rect x="68" y="97" width="64" height="10" rx="5" fill="#f5c518" opacity="0.75"/>
+        <rect x="70" y="113" width="60" height="8" rx="4" fill="#f5c518" opacity="0.55"/>
+        <circle cx="91" cy="54" r="5" fill="#1a1a1a"/>
+        <circle cx="109" cy="54" r="5" fill="#1a1a1a"/>
+        <circle cx="92.5" cy="52.5" r="1.8" fill="#fff"/>
+        <circle cx="110.5" cy="52.5" r="1.8" fill="#fff"/>
+        <line x1="88" y1="40" x2="72" y2="16" stroke="#f5c518" stroke-width="2" stroke-linecap="round"/>
+        <line x1="112" y1="40" x2="128" y2="16" stroke="#f5c518" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="71" cy="14" r="4" fill="#f5c518"/>
+        <circle cx="129" cy="14" r="4" fill="#f5c518"/>
+        <!-- Shimmer dots on wings -->
+        <circle cx="40" cy="32" r="1.5" fill="rgba(255,255,255,0.6)"/>
+        <circle cx="60" cy="26" r="1" fill="rgba(255,255,255,0.5)"/>
+        <circle cx="160" cy="32" r="1.5" fill="rgba(255,255,255,0.6)"/>
+        <circle cx="140" cy="26" r="1" fill="rgba(255,255,255,0.5)"/>
+      </svg>
+    </div>
+
+    <div class="welcome-text">
+      <p class="pre-title fade-in-up delay-1">✦ &nbsp; A Gift Just For You &nbsp; ✦</p>
+      <h1 class="main-title fade-in-up delay-2">Someone has a<br/><em>surprise for you...</em></h1>
+      <p class="sub-hint fade-in-up delay-3">Something beautiful is waiting.</p>
+    </div>
+
+    <button class="open-btn fade-in-up delay-4" id="open-btn">
+      <span class="btn-text">Open</span>
+      <span class="btn-shine"></span>
+      <span class="btn-particles"></span>
+    </button>
+  </div>
+
+  <div class="scroll-indicator">
+    <span></span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 2 · BIRTHDAY REVEAL              -->
+<!-- ══════════════════════════════════════════ -->
+<section id="reveal" class="section hidden-section">
+  <div class="floating-particles" id="particles-reveal"></div>
+  <div class="bee-swarm-bg" id="bee-swarm-reveal"></div>
+
+  <div class="reveal-content">
+    <div class="crown-icon">♛</div>
+    <p class="reveal-sub fade-in-up">This day was made for you.</p>
+    <h2 class="reveal-title cinematic-text" id="reveal-title">Happy Birthday</h2>
+    <div class="golden-line"></div>
+    <p class="reveal-tagline fade-in-up">You. Are. Magic.</p>
+    <div class="bee-parade" id="bee-parade"></div>
+  </div>
+
+  <div class="reveal-bg-text">BIRTHDAY</div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 3 · EMOTIONAL WISHES             -->
+<!-- ══════════════════════════════════════════ -->
+<section id="wishes" class="section hidden-section">
+  <div class="floating-particles" id="particles-wishes"></div>
+
+  <div class="wishes-container">
+    <p class="section-eyebrow">✦ Words From The Heart ✦</p>
+    <div class="wish-display" id="wish-display">
+      <div class="wish-bg-bee">🐝</div>
+      <p class="wish-text" id="wish-text">You matter.</p>
+      <div class="wish-dots" id="wish-dots"></div>
+    </div>
+    <div class="wishes-grid" id="wishes-grid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 4 · MEMORY GALLERY               -->
+<!-- ══════════════════════════════════════════ -->
+<section id="gallery" class="section hidden-section">
+  <div class="floating-particles" id="particles-gallery"></div>
+
+  <div class="gallery-container">
+    <p class="section-eyebrow">✦ Beautiful Moments ✦</p>
+    <h3 class="section-title">Memory Gallery</h3>
+    <p class="section-desc">Every photo tells a story.</p>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Generated by JS -->
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrap" id="lightbox-img-wrap"></div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+    <button class="lightbox-nav prev" id="lb-prev">‹</button>
+    <button class="lightbox-nav next" id="lb-next">›</button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 5 · GIFT MESSAGE                 -->
+<!-- ══════════════════════════════════════════ -->
+<section id="gift" class="section hidden-section">
+  <div class="floating-particles" id="particles-gift"></div>
+
+  <div class="gift-container">
+    <p class="section-eyebrow">✦ A Special Message ✦</p>
+    <h3 class="section-title">Something From The Heart</h3>
+
+    <div class="gift-box-wrap" id="gift-box-wrap">
+      <div class="gift-box" id="gift-box">
+        <div class="gift-glow"></div>
+        <div class="gift-body">
+          <div class="gift-ribbon-h"></div>
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-bow">
+            <div class="bow-l"></div>
+            <div class="bow-r"></div>
+            <div class="bow-center"></div>
+          </div>
+          <div class="gift-lid"></div>
+          <div class="gift-base"></div>
+        </div>
+        <p class="gift-hint">Tap to open</p>
+      </div>
+    </div>
+
+    <div class="gift-message" id="gift-message">
+      <div class="message-bee-float">
+        <svg class="bee-svg small-bee" viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg">
+          <ellipse class="wing-l" cx="20" cy="14" rx="18" ry="9" fill="rgba(255,215,0,0.3)" stroke="rgba(255,215,0,0.7)" stroke-width="1"/>
+          <ellipse class="wing-r" cx="60" cy="14" rx="18" ry="9" fill="rgba(255,215,0,0.3)" stroke="rgba(255,215,0,0.7)" stroke-width="1"/>
+          <ellipse cx="40" cy="34" rx="14" ry="19" fill="#111" stroke="#f5c518" stroke-width="1.5"/>
+          <ellipse cx="40" cy="23" rx="10" ry="8" fill="#f5c518"/>
+          <rect x="27" y="32" width="26" height="5" rx="2.5" fill="#f5c518" opacity="0.9"/>
+          <rect x="28" y="40" width="24" height="4" rx="2" fill="#f5c518" opacity="0.7"/>
+          <circle cx="36" cy="21" r="2.5" fill="#1a1a1a"/>
+          <circle cx="44" cy="21" r="2.5" fill="#1a1a1a"/>
+          <circle cx="36.8" cy="20.2" r="0.9" fill="#fff"/>
+          <circle cx="44.8" cy="20.2" r="0.9" fill="#fff"/>
+          <line x1="35" y1="15" x2="28" y2="5" stroke="#f5c518" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="45" y1="15" x2="52" y2="5" stroke="#f5c518" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="28" cy="4" r="2" fill="#f5c518"/>
+          <circle cx="52" cy="4" r="2" fill="#f5c518"/>
+        </svg>
+      </div>
+      <blockquote class="special-message" id="special-message-text">
+        <!-- Populated by JS -->
+      </blockquote>
+      <div class="message-signature">— With all the love in the world 🐝</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 6 · TIMELINE                     -->
+<!-- ══════════════════════════════════════════ -->
+<section id="timeline" class="section hidden-section">
+  <div class="floating-particles" id="particles-timeline"></div>
+
+  <div class="timeline-container">
+    <p class="section-eyebrow">✦ Your Story ✦</p>
+    <h3 class="section-title">The Journey So Far</h3>
+
+    <div class="timeline" id="timeline-list">
+      <!-- Generated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 7 · CELEBRATION                  -->
+<!-- ══════════════════════════════════════════ -->
+<section id="celebration" class="section hidden-section">
+  <canvas id="fireworks-canvas"></canvas>
+  <div id="confetti-container"></div>
+  <div class="bee-swarm-celebration" id="bee-swarm-cel"></div>
+
+  <div class="celebration-content">
+    <div class="sparkle-ring">
+      <span class="sparkle-star" style="--i:0">✦</span>
+      <span class="sparkle-star" style="--i:1">★</span>
+      <span class="sparkle-star" style="--i:2">✦</span>
+      <span class="sparkle-star" style="--i:3">★</span>
+      <span class="sparkle-star" style="--i:4">✦</span>
+      <span class="sparkle-star" style="--i:5">★</span>
+      <span class="sparkle-star" style="--i:6">✦</span>
+      <span class="sparkle-star" style="--i:7">★</span>
+    </div>
+    <h2 class="celebration-title">It's Your Day!</h2>
+    <p class="celebration-sub">Celebrate every beautiful moment.</p>
+    <div class="celebration-bees" id="celebration-bees"></div>
+    <button class="celebrate-btn" id="celebrate-btn">
+      <span>🎉 Celebrate Again!</span>
+    </button>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════ -->
+<!--  SECTION 8 · GRAND FINALE                 -->
+<!-- ══════════════════════════════════════════ -->
+<section id="finale" class="section hidden-section">
+  <div class="finale-bg"></div>
+  <div class="floating-lights" id="floating-lights"></div>
+  <div class="bee-swarm-finale" id="bee-swarm-finale"></div>
+
+  <div class="finale-content">
+    <div class="finale-bee-hero">
+      <svg class="bee-svg finale-bee" viewBox="0 0 240 170" xmlns="http://www.w3.org/2000/svg">
+        <ellipse class="wing-l" cx="62" cy="46" rx="58" ry="30" fill="rgba(255,215,0,0.2)" stroke="rgba(255,215,0,0.55)" stroke-width="1.5"/>
+        <ellipse class="wing-r" cx="178" cy="46" rx="58" ry="30" fill="rgba(255,215,0,0.2)" stroke="rgba(255,215,0,0.55)" stroke-width="1.5"/>
+        <ellipse cx="120" cy="105" rx="42" ry="58" fill="#0d0d0d" stroke="#f5c518" stroke-width="2"/>
+        <ellipse cx="120" cy="72" rx="28" ry="22" fill="#f5c518"/>
+        <rect x="80" y="98" width="80" height="14" rx="7" fill="#f5c518" opacity="0.9"/>
+        <rect x="82" y="117" width="76" height="12" rx="6" fill="#f5c518" opacity="0.75"/>
+        <rect x="84" y="134" width="72" height="10" rx="5" fill="#f5c518" opacity="0.55"/>
+        <circle cx="110" cy="67" r="6" fill="#1a1a1a"/>
+        <circle cx="130" cy="67" r="6" fill="#1a1a1a"/>
+        <circle cx="111.5" cy="65.5" r="2.2" fill="#fff"/>
+        <circle cx="131.5" cy="65.5" r="2.2" fill="#fff"/>
+        <line x1="106" y1="50" x2="87" y2="20" stroke="#f5c518" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="134" y1="50" x2="153" y2="20" stroke="#f5c518" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="86" cy="18" r="5" fill="#f5c518"/>
+        <circle cx="154" cy="18" r="5" fill="#f5c518"/>
+        <!-- Shimmer on wings -->
+        <circle cx="45" cy="38" r="2.5" fill="rgba(255,255,255,0.5)"/>
+        <circle cx="72" cy="30" r="1.8" fill="rgba(255,255,255,0.4)"/>
+        <circle cx="195" cy="38" r="2.5" fill="rgba(255,255,255,0.5)"/>
+        <circle cx="168" cy="30" r="1.8" fill="rgba(255,255,255,0.4)"/>
+      </svg>
+    </div>
+
+    <div class="finale-text">
+      <p class="finale-line-1">The world is brighter</p>
+      <p class="finale-line-2">because of <em>you.</em></p>
+      <div class="golden-divider">✦ &nbsp;&nbsp; ✦ &nbsp;&nbsp; ✦</div>
+      <h2 class="finale-birthday">Happy Birthday.</h2>
+      <p class="finale-wish">May every day feel like this one.</p>
+    </div>
+
+    <div class="finale-floating-bees" id="finale-floating-bees"></div>
+  </div>
+</section>
+
+<!-- AUDIO (synthesized tones — no external file needed) -->
+<audio id="bg-music" loop>
+  <source src="assets/music.mp3" type="audio/mpeg"/>
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
